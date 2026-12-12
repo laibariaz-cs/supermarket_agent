@@ -1,0 +1,27 @@
+[project]
+name = "supermarket-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Laiba Riaz", email = "laibariaz.dev@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastmcp>=2.14,<3",
+    "langchain>=1.6.0",
+    "langchain-core>=1.9.4",
+    "langchain-google-genai>=4.6.0",
+    "langchain-mcp-adapters==0.3.2",
+    "langchain-ollama>=1.2.0",
+    "langchain-text-splitters>=1.2.0",
+    "mcp>=1.24,<2",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+supermarket-agent = "supermarket_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"
